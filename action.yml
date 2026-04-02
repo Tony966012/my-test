@@ -1,0 +1,8 @@
+name: "test-action"
+description: "test"
+inputs:
+  input:
+    required: true
+runs:
+  using: "node16"
+  main: "action/index.js"
